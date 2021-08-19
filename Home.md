@@ -4,9 +4,7 @@ This repository helps in provisioning SAP systems on IBM Cloud leveraging Differ
 
 We will continue to share insight in to latest developments that can help catch up on latest announcements related to SAP deployments on IBM Cloud.
 
-## Common Setups
-
-Some of the common setup instructions are:
+# List of Topics
 
 1. [Introduction to IBM Cloud for SAP](NEWACCOUNT.md)
 2. [Compute for SAP](PAYASYOUGO.md)
